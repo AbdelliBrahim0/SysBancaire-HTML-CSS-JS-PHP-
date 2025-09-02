@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zitouna Banque - Votre Partenaire Financier de Confiance</title>
+    <link rel="stylesheet" href="./public/css/home.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        /* Fallback styles if home.css fails to load */
+        .floating-logo {
+            max-width: 320px;
+            width: 80%;
+            height: auto;
+            display: block;
+            margin: 0 auto;
+            position: relative;
+            z-index: 100;
+        }
+        
+        @keyframes float {
+            0% { transform: translateY(0) translateZ(0); }
+            50% { transform: translateY(-20px) translateZ(0); }
+            100% { transform: translateY(0) translateZ(0); }
+        }
+    </style>
+</head>
+<body>
+    <!-- Particules d'arrière-plan -->
+    <div id="particles-js"></div>
+    
+    <!-- Conteneur principal -->
+    <div class="main-container">
+       
+
+        <!-- Section principale -->
+        <main class="hero-section">
+            <div class="content-wrapper">
+                <!-- Animation du titre principal -->
+                <div class="title-container">
+                    <img src="./public/img/logo.png" alt="Zitouna Banque" class="floating-logo">
+                </div>
+
+                <!-- Slogan avec animation -->
+                <div class="slogan-container">
+                    <p class="slogan">
+                        <span class="slogan-line">Bienvenue dans l'excellence bancaire</span>
+                        <span class="slogan-line">Votre succès, notre engagement</span>
+                    </p>
+                </div>
+
+                <!-- Bouton d'accès au dashboard -->
+                <div class="cta-container">
+                    <button class="cta-button" onclick="redirectToLogin()">
+                        <span class="button-text">Accéder au Dashboard</span>
+                        <span class="button-icon">
+                            <i class="fas fa-arrow-right"></i>
+                        </span>
+                        <div class="button-ripple"></div>
+                    </button>
+                </div>
+
+                <!-- Indicateurs de fonctionnalités -->
+                <div class="features-preview">
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <span class="feature-text">Sécurité Maximale</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <span class="feature-text">Gestion Avancée</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <span class="feature-text">Service Client</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Éléments décoratifs animés -->
+            <div class="floating-elements">
+                <div class="floating-element element-1">
+                    <i class="fas fa-coins"></i>
+                </div>
+                <div class="floating-element element-2">
+                    <i class="fas fa-credit-card"></i>
+                </div>
+                <div class="floating-element element-3">
+                    <i class="fas fa-chart-pie"></i>
+                </div>
+                <div class="floating-element element-4">
+                    <i class="fas fa-handshake"></i>
+                </div>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-content">
+                <p>&copy; 2024 Zitouna Banque. Tous droits réservés.</p>
+                <div class="footer-links">
+                    <span>Système de Gestion Bancaire v1.0</span>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script>
+        // Initialize logo animation
+        document.addEventListener('DOMContentLoaded', function() {
+            const logo = document.querySelector('.floating-logo');
+            if (logo) {
+                // Force animation restart
+                logo.style.animation = 'none';
+                void logo.offsetWidth; // Trigger reflow
+                logo.style.animation = 'float 3s ease-in-out infinite';
+            }
+        });
+    </script>
+    <script src="./public/js/home.js"></script>
+    <script>
+        console.log('Logo path updated');
+    </script>
+</body>
+</html>
